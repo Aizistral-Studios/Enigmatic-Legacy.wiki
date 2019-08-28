@@ -15,7 +15,7 @@ The last effect can be toggled on and off if whenever you want it, by right-clic
 <br/>
 <br/>
 ## Trivia:
-Obviously enought, significant boost of mining speed and increased block reach make this item perfect for mining sessions and clearing out large areas of blocks. Mining speed boost applies independently of block types and tools used on them. It can also be combined with Haste effect to achieve even faster block breaking speeds.
+Obviously enough, significant boost of mining speed and increased block reach make this item perfect for mining sessions and clearing out large areas of blocks. Mining speed boost applies independently of block types and tools used on them. It can also be combined with Haste effect to achieve even faster block breaking speeds.
 
 The exact conditions for having **Night Vision** when wearing the charm are as following:
 * Wearer's altitude must be below level 50.
