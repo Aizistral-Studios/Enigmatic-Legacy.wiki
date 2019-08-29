@@ -8,7 +8,7 @@ It can be created in a Brewing Stand, by combining **Awkward Potion** with **Net
 
 ![Potion of Haste, Default - Brewing](https://i.imgur.com/l8nmYVS.png)
 
-You can then add **Redstone** to extend it's duration to 8 minutes, or **Glowstone Dust** to create potion with effect level **II** and **1.5 minutes** duration. Extended and empowered versions of potion could also be brewed with **Glowstone Dust** and **Redstone** respectively, to obtain the ultimate version that has effect level **II** and duration of **4 minutes**.
+You can then add **Redstone** to extend it's duration to **8 minutes**, or **Glowstone Dust** to create potion with effect level **II** and **1.5 minutes** duration. Extended and empowered versions of potion could also be brewed with **Glowstone Dust** and **Redstone** respectively, to obtain the ultimate version that has effect level **II** and duration of **4 minutes**.
 
 Alternatively, there is a small chance to find default version of the potion in most of the Overworld dungeons.
 <br/>
