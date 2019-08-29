@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Brewing Stand, by combining Awkward Potion with Nether Quartz:
+It can be created in a Brewing Stand, by combining **Awkward Potion** with **Nether Quartz**:
 
 ![Potion of Haste, Default - Brewing](https://i.imgur.com/l8nmYVS.png)
 
@@ -17,8 +17,8 @@ When cosumed by a player, it will grant them **Haste** status effect, of level a
 <br/>
 ## Trivia:
 Unlike vanilla potions, this one has four variations: extended, empowered, and ultimate:
-* The **Extended** version provides **8 minutes** of Haste with effect level **I**
-* The **Empowered** version provides **1.5 minutes** of Haste with effect level **II**
-* The **Ultimate** version provides **4 minutes** of Haste with effect level **II**
+* The **Extended** version provides **8 minutes** of **Haste** with effect level **I**
+* The **Empowered** version provides **1.5 minutes** of **Haste** with effect level **II**
+* The **Ultimate** version provides **4 minutes** of **Haste** with effect level **II**
 
 <ins>This potion cannot be brewed into splash or lingering types<ins>.
