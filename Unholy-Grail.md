@@ -8,7 +8,7 @@ There is a small chance to find it in most of the Overworld dungeons. No other w
 <br/>
 <br/>
 ## Effects:
-Nothing good for you health.
+Nothing good for your health.
 <br/>
 <br/>
 ## Trivia:
