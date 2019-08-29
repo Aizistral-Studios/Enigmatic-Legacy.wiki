@@ -23,7 +23,7 @@ List of monsters that could be beheaded includes:
 * Skeleton;
 * Creeper;
 * Wither Skeleton;
-* Dragon.
+* Ender Dragon.
 
 Chance to behead **Wither Skeleton** stacks up with default chance of it to drop it's head.
 
