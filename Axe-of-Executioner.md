@@ -29,4 +29,4 @@ Chance to behead **Wither Skeleton** stacks up with default chance of it to drop
 
 Additional **Looting** level provided by **Emblem of Monster Slayer** also counts up towards the increase in beheading chance, allowing to reach a maximum chance of **30%**.
 
-Texture of the axe is directly copied from **Forbidden Magic**, and from here is originated idea behind it's functioning.
+Texture of the axe is directly copied from **Forbidden Magic**, and from there is originated idea behind it's functioning.
