@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can rarely be found in Overworld dungeons. No other ways of obtaining it are known.
+It can rarely be found in Overworld dungeons. No other ways of obtaining the grail are known.
 <br/>
 <br/>
 ## Effects:
