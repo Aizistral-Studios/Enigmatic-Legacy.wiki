@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-There is a small chance to find it in most of the Overworld dungeons. No other ways of obtaining it are known.
+It can rarely be found in Overworld dungeons. No other ways of obtaining it are known.
 <br/>
 <br/>
 ## Effects:
