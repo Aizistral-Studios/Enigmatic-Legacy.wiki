@@ -1,3 +1,13 @@
+**Conventional Items:**
+* [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
+* [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
+* [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
+* [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
+
+**Potions:**
+* [Potion of Haste](https://github.com/Extegral/Enigmatic-Legacy/wiki/Potion-of-Haste)
+* [Potion of Recall](https://github.com/Extegral/Enigmatic-Legacy/wiki/Potion-of-Recall)
+
 **Charms:**
 * [Enigmatic Amulet](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enigmatic-Amulet)
 * [Charm of Treasure Hunter](https://github.com/Extegral/Enigmatic-Legacy/wiki/Charm-of-Treasure-Hunter)
@@ -11,6 +21,7 @@
 * [Ring of Ender](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-Ender)
 
 **Arcane Scrolls:**
+* [Blank Scroll](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blank-Scroll)
 * [Gift of the Heaven](https://github.com/Extegral/Enigmatic-Legacy/wiki/Gift-of-the-Heaven)
 * [Scroll of Ageless Wisdom](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Ageless-Wisdom)
 * [Scroll of Postmortal Recall](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Postmortal-Recall)
