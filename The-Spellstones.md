@@ -19,3 +19,4 @@ Currently, there are 6 known Spellstones:
  * [Blazing Core](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blazing-Core)
  * [Eye of the Nebula](https://github.com/Extegral/Enigmatic-Legacy/wiki/Eye-of-the-Nebula)
  * [Pearl of the Void](https://github.com/Extegral/Enigmatic-Legacy/wiki/Pearl-of-the-Void)
+ * [Heart of Creation](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-Creation)
