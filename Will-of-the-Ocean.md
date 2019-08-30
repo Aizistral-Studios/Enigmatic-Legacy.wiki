@@ -15,7 +15,7 @@ While worn in Spellstone slot, it will give the bearer unlimited underwater brea
 List of underwater creatures include following monsters:
  * Drowned;
  * Guardian;
- * Elder Guardian;
+ * Elder Guardian.
 
 The experience cost for creating a thunderstorm varies between **150** and **300 experience points**. In order to trigger the ability, player needs at least **300 experience** points available.
 
