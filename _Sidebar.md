@@ -14,3 +14,12 @@
 * [Gift of the Heaven](https://github.com/Extegral/Enigmatic-Legacy/wiki/Gift-of-the-Heaven)
 * [Scroll of Ageless Wisdom](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Ageless-Wisdom)
 * [Scroll of Postmortal Recall](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Postmortal-Recall)
+
+**Spellstones:**
+ * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
+ * [Angel's Blessing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Angel's-Blessing)
+ * [Will of the Ocean](https://github.com/Extegral/Enigmatic-Legacy/wiki/Will-of-the-Ocean)
+ * [Heart of the Golem](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-the-Golem)
+ * [Blazing Core](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blazing-Core)
+ * [Eye of the Nebula](https://github.com/Extegral/Enigmatic-Legacy/wiki/Eye-of-the-Nebula)
+ * [Pearl of the Void](https://github.com/Extegral/Enigmatic-Legacy/wiki/Pearl-of-the-Void)
