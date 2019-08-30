@@ -1,3 +1,6 @@
+**Navigation Pages:**
+* [Home](https://github.com/Extegral/Enigmatic-Legacy/wiki)
+
 **Conventional Items:**
 * [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
