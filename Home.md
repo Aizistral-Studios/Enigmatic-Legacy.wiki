@@ -6,7 +6,7 @@ You can use sidebar on the right to navigate to desired pages.
 <br/>
 <br/>
 <br/>
-If you don't know what to start with, you can begin by reading following articles:
+**If you don't know what to start with, you can begin by reading following articles:**
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
 <br/>
 Wiki will be expanded in future, alongside with adding new contents and improving existing ones.<br/>Stay tuned!
