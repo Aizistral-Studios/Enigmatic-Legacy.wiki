@@ -1,6 +1,6 @@
 **I greet you.**
 
-This wiki is dedicated to **[Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)**, explaining how all of it's items, features and mechanics work.<br/>Here you can find all the recipes in the mod and all up-to-date info you will need to master it.
+This wiki is dedicated to **[Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)**, explaining how all of it's items, features and mechanics work. Here you can find all the recipes in the mod and all up-to-date info you will need to master it.
 
 You can use sidebar on the right to navigate to desired pages.
 <br/>
