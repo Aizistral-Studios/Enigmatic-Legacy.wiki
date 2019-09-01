@@ -20,4 +20,4 @@ Leaves behind empty glass bottle after being crafted with item.
 <br/>
 <br/>
 ## Trivia:
-Any enchantments, effect and data of the original item is preserved when repairing. Therefore, **Mending Mixture** is a perfect way to repair expensive tools and armor with lots of enchantmens of them, while regular **Anvil** will consume a lot of resources and experience to do that.
+Any enchantments, effect and data of the original item is preserved when repairing. Therefore, **Mending Mixture** is a perfect way to repair expensive tools and armor with lots of enchantmens on them, while regular **Anvil** will consume a lot of resources and experience to do that.
