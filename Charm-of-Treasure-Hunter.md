@@ -10,7 +10,7 @@ It can be created in a Crafting Table, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When worn in the Charm slot, it will give the wearer **+200% Mining Speed**, **+2.15 Reach Distance**, **+1 Luck** and **Night Vision** effect if they are in darkness, deep enough underground.<br/>
+When worn in the Charm slot, it will give the wearer **+50% Mining Speed**, **+2.15 Reach Distance**, **+1 Luck** and **Night Vision** effect if they are in darkness, deep enough underground.<br/>
 The last effect can be toggled on and off if whenever you want it, by right-clicking with charm in hand.
 <br/>
 <br/>
