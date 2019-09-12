@@ -2,12 +2,14 @@
 * [Home](https://github.com/Extegral/Enigmatic-Legacy/wiki)
 
 **Conventional Items:**
+* [Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)
 * [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
 * [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
 
 **Potions:**
+* [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
 * [Potion of Haste](https://github.com/Extegral/Enigmatic-Legacy/wiki/Potion-of-Haste)
 * [Potion of Recall](https://github.com/Extegral/Enigmatic-Legacy/wiki/Potion-of-Recall)
 
