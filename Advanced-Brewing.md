@@ -14,7 +14,7 @@ Depending on the status effect of the potion, brewing it into ultimate version m
 
 ## <ins>How to brew Ultimate Potions:<ins/>
 
-Ultimate potions require **Astral Dust** to be brewed, which can be commonly found in chests generated within End Cities.
+Ultimate potions require **[Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)** to be brewed.
 
 ![Ultimate Leaping Brewing](https://i.imgur.com/6KCXncW.png)
 
