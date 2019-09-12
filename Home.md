@@ -5,7 +5,6 @@ This wiki is dedicated to **[Enigmatic Legacy](https://www.curseforge.com/minecr
 You can use sidebar on the right to navigate to desired pages.
 <br/>
 <br/>
-<br/>
 **If you don't know what to start with, you can begin by reading following articles:**
 * [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
