@@ -1,0 +1,1 @@
+Supported **Enigmatic Legacy** Version: **1.2.2**
