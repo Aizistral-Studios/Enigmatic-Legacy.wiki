@@ -1,4 +1,4 @@
-<br/><ins>Wiki is being updated to **1.3.1**. Please wait.<ins/>
+<ins>Wiki is being updated to **1.3.1**. Please wait.<ins/>
 
 **I greet you.**
 
