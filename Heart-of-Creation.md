@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_- How powerful you desire to be?.._<br/>_- Yes._
 
 ![Heart of Creation](https://i.imgur.com/Ccn3V7j.png)
 <br/>
