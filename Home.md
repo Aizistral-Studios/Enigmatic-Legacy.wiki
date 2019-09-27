@@ -1,3 +1,5 @@
+<br/><ins>Wiki is being updated to **1.3.1**. Please wait.<ins/>
+
 **I greet you.**
 
 This wiki is dedicated to **[Enigmatic Legacy](https://www.curseforge.com/minecraft/mc-mods/enigmatic-legacy)**, explaining how all of it's items, features and mechanics work. Here you can find all the recipes in the mod and all up-to-date info you will need to master it.
@@ -10,5 +12,3 @@ You can use sidebar on the right to navigate to desired pages.
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
 <br/>
 Wiki will be expanded in future, alongside with adding new content and improving existing stuff.<br/>Stay tuned!
-
-<br/><ins>Wiki is being updated to **1.3.1**. Please wait.<ins/>
