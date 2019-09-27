@@ -10,3 +10,5 @@ You can use sidebar on the right to navigate to desired pages.
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
 <br/>
 Wiki will be expanded in future, alongside with adding new content and improving existing stuff.<br/>Stay tuned!
+
+<br/><ins>Wiki is being updated to **1.3.1**. Please wait.<ins/>
