@@ -4,11 +4,11 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Extradimensional Eye Recipe](https://i.imgur.com/bL7N0q2.png)
 
-Alternatively, there is a small chance to find it in chests generated within End City.
+Alternatively, there is a small chance to find it in chests generated within **End City**.
 <br/>
 <br/>
 ## Effects:
