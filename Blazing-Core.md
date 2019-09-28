@@ -4,11 +4,11 @@ _Insert some overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining
-It can be found in chests generated within Nether Fortress.
+It can be found in chests generated within **Nether Fortress**.
 <br/>
 <br/>
 ## Effects
-While worn in Spellstone slot, it will extinguish its bearer when they are set on fire, burn any creatures that attack them in melee, and provide them with immunity to fire and lava. Also, any status effects applied the bearer of the core will tick two times faster than normal.
+While equipped in **Spellstone** slot, it will extinguish its bearer when they are set on fire, burn any creatures that attack them in melee, and provide them with immunity to fire and lava. Also, any status effects applied the bearer of the core will tick two times faster than normal.
 <br/>
 <br/>
 ## Trivia
