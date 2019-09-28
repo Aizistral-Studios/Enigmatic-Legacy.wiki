@@ -14,4 +14,4 @@ When worn in the **Charm** slot, it will give the wearer **+2 Armor Points** and
 ## Trivia:
 Every such amulet has an inscription on it, containing the name of the one who initially possessed it (except if spawned from creative/commands, or obtained through some other unintended ways). However, the inscription doesn't seem to affect it's functioning in any way - you can wear other player's **Enigmatic Amulet** just fine, receiving the identical effects.
 
-<ins>There is no other way of obtaining this item</ins>, and since every player only gains one, you might want to avoid loosing it at all costs.
+There is no other way of obtaining this item, and since every player only gains one, you might want to avoid loosing it at all costs.
