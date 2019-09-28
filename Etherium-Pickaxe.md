@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Etherium Pickaxe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/etherium_pickaxe_craft.png)
 <br/>
@@ -14,4 +14,4 @@ When mining a block that pickaxe is effective on, it will break additional such 
 <br/>
 <br/>
 ## Trivia:
-Etherium Pickaxe has a harvest level of 4, which usually means that it can harvest any blocks Diamond Pickaxe can. It also has 3000 points of durability and slightly faster breaking speed, similar to other tools made of Etherium.
+**Etherium Pickaxe** has a harvest level of **4**, which usually means that it can harvest any blocks **Diamond Pickaxe** can. It also has **3000 points** of durability and slightly faster breaking speed, similar to other tools made of **[Etherium](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)**.
