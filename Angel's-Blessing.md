@@ -4,11 +4,11 @@ _Insert some overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining
-It can be found in chests generated within Village Temples, Jungle Temples and Desert Pyramids.
+It can be found in chests generated within **Village Temples**, **Jungle Temples** and **Desert Pyramids**.
 <br/>
 <br/>
 ## Effects
-While worn in Spellstone slot, it will give the bearer immunity to fall damage and will redirect any projectiles in their closest proximity away from them. When triggered, it's active ability will instantly accelerate you in the direction you are looking, adding up to previous velocity.
+While equipped in **Spellstone** slot, it will give the bearer immunity to fall damage and will redirect any projectiles in their closest proximity away from them. When triggered, it's active ability will instantly accelerate you in the direction you are looking, adding up to previous velocity.
 <br/>
 <br/>
 ## Trivia
