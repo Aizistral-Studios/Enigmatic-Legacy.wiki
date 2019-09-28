@@ -4,11 +4,11 @@ _Insert some overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining
-It can be found in chests generated within End Cities and, much more rarely, Strongholds.
+It can be found in chests generated within **End Cities** and, much more rarely, **Strongholds**.
 <br/>
 <br/>
 ## Effects
-While worn in Spellstone slot, it will give the bearer **65% Magic Damage Resistance** and **15% Chance** to teleport away from any attack without receiving any damage. When triggered, it's active ability will teleport you right behind the creature you are currently looking at.
+While equipped in **Spellstone** slot, it will give the bearer **65% Magic Damage Resistance** and **15% Chance** to teleport away from any attack without receiving any damage. When triggered, it's active ability will teleport you right behind the creature you are currently looking at.
 <br/>
 <br/>
 ## Trivia
