@@ -25,3 +25,5 @@ Active ability of **Heart of Creation** allows player to summon skulls similar t
 Skulls will attempt to target the block player is looking at. If no block is present, they will instead be launched towards the point **64 blocks** ahead in the sight direction.
 
 Most of them behave similarly to skulls of **Wither** and have the same explosion power and radius. There is however a **25% probability** to summon stronger version of the skull on each shot. This version is slightly bigger visually, has larger explosion radius and is capable of destroying most solid blocks.
+
+If a skull exists for more than **20 seconds** without colliding a block or entity, it will explode right away.
