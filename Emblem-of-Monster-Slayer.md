@@ -4,13 +4,13 @@ _For centuries, it was the bane of creatures lurking in the dark._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Emblem of Monster Slayer Recipe](https://i.imgur.com/8LErZME.png)
 <br/>
 <br/>
 ## Effects:
-When worn in the Charm slot, it will give the wearer **+25% Damage** against undead creatures, **+10% Damage** against other agressive creatures, **+1 Looting Level**, and will double amount of experience dropped from any monsters.
+When worn in the **Charm** slot, it will give the wearer **+25% Damage** against undead creatures, **+10% Damage** against other agressive creatures, **+1 Looting Level**, and will double amount of experience dropped from any monsters.
 <br/>
 <br/>
 ## Trivia:
