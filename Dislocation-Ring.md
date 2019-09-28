@@ -14,7 +14,7 @@ When worn in the **Ring** slot, it will collect any dropped items within **16 bl
 <br/>
 <br/>
 ## Trivia:
-**Ring of Dislocation** is a direct upgrade from **Magnetic Ring**, collecting items more effectively and it radius twice as large.
+**Ring of Dislocation** is a direct upgrade from **[Magnetic Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Magnetic-Ring)**, collecting items more effectively and it radius twice as large.
 
 The exact way of it's functioning is that it teleports any dropped items it locates within it's effective radius on the position of it's bearer, setting the pickup cooldown to **0** so that most of the time they will end up in player's inventory in an instant of an eye.
 
