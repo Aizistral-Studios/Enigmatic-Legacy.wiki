@@ -4,10 +4,10 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Ender Rod Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/ender_rod_craft.png)
 <br/>
 <br/>
 ## Trivia:
-Ender Rods are used to create tools out of Etherium.
+**Ender Rods** are used to create tools out of **[Etherium]((https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot))**.
