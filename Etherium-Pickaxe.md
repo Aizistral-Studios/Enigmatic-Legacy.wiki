@@ -1,12 +1,12 @@
 _Insert overthinked lore stuff here._
 
-![Etherium Pickaxe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/6d64dc8574d543419b04b029e74b27479f61b90b/.github/wiki/etherium_pickaxe.png)
+![Etherium Pickaxe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_pickaxe.png)
 <br/>
 <br/>
 ## Obtaining:
 It can be created in a Crafting Table, via shaped recipe:
 
-![Etherium Pickaxe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/6d64dc8574d543419b04b029e74b27479f61b90b/.github/wiki/craft/etherium_pickaxe_craft.png)
+![Etherium Pickaxe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/etherium_pickaxe_craft.png)
 <br/>
 <br/>
 ## Effects:
