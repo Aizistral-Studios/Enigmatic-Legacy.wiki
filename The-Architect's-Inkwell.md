@@ -26,6 +26,8 @@ Here is an example of inscribing a text line with dark purple color formatting a
 
 Operations with The Architect's Inkwell and Lore Fragment in Anvil always cost one level of experience.
 
+***
+
 For the reference, here is all possible Minecraft formattings depicted graphically:
 
 ![Minecraft Formatting](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/mc_formatting.gif)
