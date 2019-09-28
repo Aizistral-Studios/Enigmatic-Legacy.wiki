@@ -10,7 +10,7 @@ It can be created in a **Crafting Table**, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When worn in the **Arcane Scroll** slot and activated, it will quickly consume or retreive player's experience, depending on the mode chosen. It will also collect any experience orb in the radius of **16 blocks** from it's bearer. If deactivated, all of it's effects will be disabled.
+When equipped in the **Arcane Scroll** slot and activated, it will quickly consume or retreive player's experience, depending on the mode chosen. It will also collect any experience orb in the radius of **16 blocks** from it's bearer. If deactivated, all of it's effects will be disabled.
 <br/>
 <br/>
 ## Trivia:
