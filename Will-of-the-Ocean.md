@@ -4,11 +4,11 @@ _Insert some overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining
-It can be found in chests generated within Underwater Ruins, Shipwrecks and in Buried Treasures.
+It can be found in chests generated within **Underwater Ruins**, **Shipwrecks** and in **Buried Treasures**.
 <br/>
 <br/>
 ## Effects
-While worn in Spellstone slot, it will give the bearer unlimited underwater breathing, **Night Vision** effect when they are submerged in water, **50% Damage Resistance** against any underwater creatures, and will triple their swimming speed. When triggered, it's active ability will start a thunderstorm in the world at the cost of bearer's experience - if it's not raining or thundering already.
+While equipped in **Spellstone** slot, it will give the bearer unlimited underwater breathing, **Night Vision** effect when they are submerged in water, **50% Damage Resistance** against any underwater creatures, and will triple their swimming speed. When triggered, it's active ability will start a thunderstorm in the world at the cost of bearer's experience - if it's not raining or thundering already.
 <br/>
 <br/>
 ## Trivia
