@@ -1,6 +1,6 @@
 _Insert overthinked lore stuff here._
 
-![Axe of Executioner](https://i.imgur.com/dIXteQ6.png)
+![Axe of Executioner](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/forbidden_axe.png)
 <br/>
 <br/>
 ## Obtaining:
