@@ -7,6 +7,8 @@ _Insert overthinked lore stuff here._
 It can be created in a Crafting Table, via shaped recipe:
 
 ![The Architect's Inkwell Recipe](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/craft/lore_inscriber_craft.png)
+
+Alternatively, there is a chance to find it in most Overworld dungeons, or in End Cities.
 <br/>
 <br/>
 ## Trivia:
