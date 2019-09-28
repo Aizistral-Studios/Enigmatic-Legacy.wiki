@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Etherium Waraxe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/etherium_waraxe_craft.png)
 <br/>
@@ -14,6 +14,6 @@ When mining a block that waraxe is effective on, it will break additional such b
 <br/>
 <br/>
 ## Trivia:
-Etherium Waraxe has 3000 points of durability and slightly faster breaking speed, similar to other tools made of Etherium. It's noticeable difference from regular axes is that it can effectively harvest not only wood, but also leaves, cactus and bamboo.
+**Etherium Waraxe** has **3000 points** of durability and slightly faster breaking speed, similar to other tools made of **[Etherium](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)**. It's noticeable difference from regular axes is that it can effectively harvest not only **Wood**, but also **Leaves**, **Cactus** and **Bamboo**.
 
-It is also considered one of three etherium tools that are effective as weapons. Etherium Waraxe has longest attack cooldown of them all, even longer than that of vanilla axes - but deals 16 points of damage on regular attack, which is, needless to say, a lot. Combined with ability to disable shields, the waraxe can be especially deadly in PvP.
+It is also considered one of three etherium tools that are effective as weapons. **Etherium Waraxe** has longest attack cooldown of them all, even longer than that of vanilla axes - but deals **16 points** of damage on regular attack, which is, needless to say, a lot. Combined with ability to disable shields, the waraxe can be especially deadly in **PvP** encounters.
