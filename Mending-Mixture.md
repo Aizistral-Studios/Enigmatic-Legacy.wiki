@@ -4,11 +4,11 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shapeless recipe:
+It can be created in a **Crafting Table**, via shapeless recipe:
 
 ![Mending Mixture Recipe](https://i.imgur.com/niYyLvy.png)
 
-Alternatively, there is a small chance to find it in chests generated within End City.
+Alternatively, there is a small chance to find it in chests generated within **End City**.
 <br/>
 <br/>
 ## Effects:
@@ -16,7 +16,7 @@ Allows you to fully restore durability of basically any damageable item, by comb
 
 ![Mending Mixture Repair Recipe](https://i.imgur.com/oRVgX8w.png)
 
-Leaves behind empty glass bottle after being crafted with item.
+Leaves behind empty **Glass Bottle** after being crafted with item.
 <br/>
 <br/>
 ## Trivia:
