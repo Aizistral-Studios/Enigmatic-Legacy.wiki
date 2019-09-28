@@ -1,0 +1,23 @@
+_Insert overthinked lore stuff here._
+
+![Lore Fragment](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_fragment.png)
+<br/>
+<br/>
+## Obtaining:
+It can be created in a Crafting Table, via shaped recipe:
+
+![Lore Fragment Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/lore_fragment_craft.png)
+
+Lore Fragments can also be found in chests within stronghold library.
+<br/>
+<br/>
+## Trivia:
+Lore Fragments can be used to inscribe formattable name and text upon them, using The Architect's Inkwell.
+
+Their main purpose lies in ability to combine them with basically any item, in order to attach all writings on the fragment to that item:
+
+![Lore Fragment Attaching](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_fragment_attaching.png)
+
+Lore Fragment shouldn't necessarily have both custom name and lore lines written to it. If only text is written - the item to which it is applied will have those lines attached, but it's name will remain the same. Same for only name.
+
+The lore lines and custom name on the fragment, however, displace previous name and lore lines applied to the item (if present).
