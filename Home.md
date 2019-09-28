@@ -8,5 +8,6 @@ You can use sidebar on the right to navigate to desired pages.
 **If you don't know what to start with, you can begin by reading following articles:**
 * [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
+* [Config Versioning](https://github.com/Extegral/Enigmatic-Legacy/wiki/Config-Versioning)
 <br/>
 Wiki will be expanded in future, alongside with adding new content and improving existing stuff.<br/>Stay tuned!
