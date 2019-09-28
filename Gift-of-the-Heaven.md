@@ -10,7 +10,7 @@ It can be created in a **Crafting Table**, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When worn in the **Arcane Scroll** slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience. When flying, it will also compensate mining speed penalty, boosting block breaking rate back to regular value.
+When equipped in the **Arcane Scroll** slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience. When flying, it will also compensate mining speed penalty, boosting block breaking rate back to regular value.
 <br/>
 <br/>
 ## Trivia:
