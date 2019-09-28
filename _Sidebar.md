@@ -4,7 +4,7 @@
 **Conventional Items:**
 * [Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)
 * [Etherium Ore](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ore)
-* [Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium Ingot)
+* [Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)
 * [Ender Rod](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ender-Rod)
 * [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
