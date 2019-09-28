@@ -18,7 +18,7 @@ It is located in the **Generic Config** category:
 ```
 
 ## Updating Outdated Config
-When you install version of **Enigmatic Legacy** that has newer version of the config, ALL the values in the config file will be resetted to their default values automatically when launching a client/server.
+When you install version of **Enigmatic Legacy** that has newer version of the config, ALL the values in the config file will be resetted to their default values automatically when launching a client/server. Config version will then be changed to newer one.
 
 This also happens upon fallback to versions of **Enigmatic Legacy** with previous config version. It is however will not happen upon downgrading to the versions of **Enigmatic Legacy** that didn't have config versioning implemented yet or when updating from such versions.
 
