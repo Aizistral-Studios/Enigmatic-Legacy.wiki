@@ -10,7 +10,7 @@ It can be created in a Crafting Table, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When breaking a block that scythe is effective on, it will break additional such blocks in **3x3x3** area centered around the broken block. Pressing **Right-Click** on tillable blocks will turn them into farmland withing **3x3x1** area.
+When breaking a block that scythe is effective on, it will break additional such blocks in **3x3x3** area centered around the broken block. Pressing **Right-Click** on tillable blocks will turn them into farmland within **3x3x1** area.
 
 These effects will not trigger if player is holding **Shift**, however, allowing to harvest and till individual blocks if it's required.
 <br/>
