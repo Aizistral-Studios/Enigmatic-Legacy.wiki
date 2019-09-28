@@ -14,7 +14,7 @@ Pressing **Right-Click** while holding **Etherium Broadsword** in mainhand will 
 <br/>
 <br/>
 ## Trivia:
-Etherium Broadsword has 3000 points of durability, similar to other tools made of Etherium. It is considered one of the three etherium tools that are usable as weapons, being somewhere in between the Etherium Waraxe and Etherium Scythe in terms of attack damage and speed. It's attack cooldown is sligthly bigger than that of a regular sword.
+Etherium Broadsword has 3000 points of durability, similar to other tools made of Etherium. It is considered one of the three etherium tools that are usable as weapons, being somewhere in between the Etherium Waraxe and Etherium Scythe in terms of attack damage and speed. It's attack cooldown is sligthly longer than that of a regular sword.
 
 It's active ability is designed to serve mostly in battles, allowing for quick retreat from opponents that completely rely on melee combat. High enough attack damage allows effective series of hits and retreats for charging next attack.
 
