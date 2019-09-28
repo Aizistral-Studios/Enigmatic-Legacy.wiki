@@ -1,6 +1,6 @@
 _Insert overthinked lore stuff here._
 
-![Etherium Waraxe](https://github.com/Extegral/Enigmatic-Legacy/blob/6d64dc8574d543419b04b029e74b27479f61b90b/.github/wiki/etherium_waraxe.png)
+![Etherium Waraxe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/6d64dc8574d543419b04b029e74b27479f61b90b/.github/wiki/etherium_waraxe.png)
 <br/>
 <br/>
 ## Obtaining:
