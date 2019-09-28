@@ -4,13 +4,13 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Brewing Stand, by combining **Awkward Potion** with **Nether Quartz**:
+It can be created in a **Brewing Stand**, by combining **Awkward Potion** with **Nether Quartz**:
 
 ![Potion of Haste, Default - Brewing](https://i.imgur.com/8gzfyS7.png)
 
 You can then add **Redstone** to extend it's duration to **8 minutes**, or **Glowstone Dust** to create potion with effect level **II** and **1.5 minutes** duration. Extended and empowered versions of potion could also be brewed with **[Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)**, to obtain the ultimate version that has effect level **II** and duration of **8 minutes**.
 
-Alternatively, there is a small chance to find default version of the potion in most of the Overworld dungeons.
+Alternatively, there is a small chance to find default version of the potion in most of the **Overworld** dungeons.
 <br/>
 <br/>
 ## Effects:
