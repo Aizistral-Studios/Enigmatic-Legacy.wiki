@@ -17,3 +17,11 @@ Flight granted by **Heart of Creation** is completely similar to the flight in *
 Immortality provided by this relic protects the bearer from any damage types and death causes, preventing their health from getting lower than **1 HP**. This includes the Void and **/kill** command.
 
 Any status effect applied to the bearer will be instantly removed, whether they are buffs or debuffs.
+
+Active ability of Heart of Creation allows player to summon skulls similar to ones shot by Wither. The skulls appear slightly behind the player, scattered within some area above them. After being summoned, each skull will stay in place for half of a second while turning into direction of players sight, being launched afterwards:
+
+![Shooting Skulls](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/heart_of_creation_skulls.gif)
+
+Skulls will attempt to target the block player is looking at. If no block is present, they will instead be launched towards the point 64 blocks ahead in the sight direction.
+
+Most of them behave similarly to skulls of Wither and have the same explosion power and radius. There is however a 25% probability to summon stronger version of the skull on each shot. This version is slightly bigger visually, has bigger explosion radius and is capable of destroying most solid blocks.
