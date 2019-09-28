@@ -5,7 +5,7 @@ As a lot of items and features in the mod are affected by config, this is absolu
 If you are about to make massive tweaks via the config file, however, it is recommended to read this article in order to avoid loosing your precisely adjusted changes.
 
 ## Config Version
-Version of the config file is determined by separate parameter within it, that looks as following:
+Version of the config file is determined by separate parameter within `enigmatic-legacy-common.toml` file itself, that looks as following:
 ```
 # Version of config file. DO NOT MODIFY UNLESS YOU KNOW EXACTLY WHAT YOU'RE DOING!
 configVersion = "1.0"
