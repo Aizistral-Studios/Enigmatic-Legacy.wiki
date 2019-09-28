@@ -14,4 +14,4 @@ When mining a block that pickaxe is effective on, it will break additional such 
 <br/>
 <br/>
 ## Trivia:
-Etherium Pickaxe has a harvest level of 4, which usually means that it can harvest any blocks Diamond Pickaxe can. It also has 3000 points of durability and slightly faster breaking speed, simiral to other tools made of Etherium.
+Etherium Pickaxe has a harvest level of 4, which usually means that it can harvest any blocks Diamond Pickaxe can. It also has 3000 points of durability and slightly faster breaking speed, similar to other tools made of Etherium.
