@@ -12,11 +12,11 @@ Passive abilities are usually a permanent traits and effects that might trigger 
 
 Each stone may also possess one active ability, that can be triggered with special keybind and will then go on certain cooldown before you can use it again. If a stone has no active ability whatsoever, it will be marked as "**Absent**", and pressing the keybind in this case won't have any effect.
 
-Currently, there are 7 known Spellstones:
- * [Angel's Blessing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Angel's-Blessing)
- * [Will of the Ocean](https://github.com/Extegral/Enigmatic-Legacy/wiki/Will-of-the-Ocean)
- * [Heart of the Golem](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-the-Golem)
- * [Blazing Core](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blazing-Core)
- * [Eye of the Nebula](https://github.com/Extegral/Enigmatic-Legacy/wiki/Eye-of-the-Nebula)
- * [Pearl of the Void](https://github.com/Extegral/Enigmatic-Legacy/wiki/Pearl-of-the-Void)
- * [Heart of Creation](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-Creation)
+Currently, there are **7** known **Spellstones**:
+ * **[Angel's Blessing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Angel's-Blessing)**
+ * **[Will of the Ocean](https://github.com/Extegral/Enigmatic-Legacy/wiki/Will-of-the-Ocean)**
+ * **[Heart of the Golem](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-the-Golem)**
+ * **[Blazing Core](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blazing-Core)**
+ * **[Eye of the Nebula](https://github.com/Extegral/Enigmatic-Legacy/wiki/Eye-of-the-Nebula)**
+ * **[Pearl of the Void](https://github.com/Extegral/Enigmatic-Legacy/wiki/Pearl-of-the-Void)**
+ * **[Heart of Creation](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-Creation)**
