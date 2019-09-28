@@ -16,7 +16,7 @@ These effects will not trigger if player is holding **Shift**, however, allowing
 <br/>
 <br/>
 ## Trivia:
-Etherium Scythe has 3000 points of durability and slightly faster breaking speed, simiral to other tools made of Etherium. It's list of effective blocks includes leaves, various plants and crops, making it an effective tool for farming and clearing out large areas of grass (or other plants).
+Etherium Scythe has 3000 points of durability and slightly faster breaking speed, similar to other tools made of Etherium. It's list of effective blocks includes leaves, various plants and crops, making it an effective tool for farming and clearing out large areas of grass (or other plants).
 
 It is also considered one of three etherium tools that are effective as weapons. Etherium Scythe has shortest attack cooldown of them all, but also the lowest damage. Base damage bonuses, like from Strenght effect or Sharpness enchantment will allow to take significant advantage of short attack cooldown, bringing Etherium Scythe to the full extent of it's power. Even without them, though, it can be quick and deadly weapon on it's own.
 
