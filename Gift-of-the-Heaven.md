@@ -4,13 +4,13 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Gift of the Heaven Recipe](https://i.imgur.com/dXs0Q7X.png)
 <br/>
 <br/>
 ## Effects:
-When worn in the Arcane Scroll slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience. When flying, it will also compensate mining speed penalty, boosting block breaking rate back to regular value.
+When worn in the **Arcane Scroll** slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience. When flying, it will also compensate mining speed penalty, boosting block breaking rate back to regular value.
 <br/>
 <br/>
 ## Trivia:
@@ -19,4 +19,4 @@ Flight granted by **Gift of the Heaven** is completely similar to the flight in 
 The exact consumption mechanic for the scroll is as following:<br/>
 Each tick the bearer is actually flying, there is a **2,5% chance** that **1 experience point** will be subtracted from player's total experience. This results in average consumption of **0.5 experience points** per seconds, but may vary depending on the rand... I mean, depending on the will of the fate.
 
-Once you have 0 experience left, flight ability will be immediately disabled. This could be quite dangerous if you are flying on great heights or above the Void, so keeping track of your available experience is recommended.
+Once you have **0** experience left, flight ability will be immediately disabled. This could be quite dangerous if you are flying on great heights or above the **Void**, so keeping track of your available experience is recommended.
