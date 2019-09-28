@@ -24,8 +24,6 @@
 **Armor:**
 * [Etherium Armor](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Armor)
 
-**Conventional Items:**
-
 **Potions:**
 * [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
 * [Potion of Haste](https://github.com/Extegral/Enigmatic-Legacy/wiki/Potion-of-Haste)
