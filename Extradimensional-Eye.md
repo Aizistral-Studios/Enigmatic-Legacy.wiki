@@ -12,7 +12,7 @@ Alternatively, there is a small chance to find it in chests generated within **E
 <br/>
 <br/>
 ## Effects:
-After being bound to a location, it will teleport any entity the player left-clicks on to that location, vanishing from their inventory right after.
+After being bound to a location, it will teleport any entity the player **Left-Clicks** on to that location, vanishing from their inventory right after.
 <br/>
 <br/>
 ## Trivia:
