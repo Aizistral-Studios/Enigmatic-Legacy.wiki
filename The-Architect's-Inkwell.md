@@ -24,7 +24,7 @@ Here is an example of inscribing a text line with dark purple color formatting a
 
 ![The Architect's Inkwell Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_inscriber_writing.png)
 
-Operations with **The Architect's Inkwell** and **Lore Fragment** in **Anvil** always cost one level of experience.
+Operations with **The Architect's Inkwell** and **Lore Fragment** in **Anvil** always cost **1 level** of experience.
 
 ***
 
