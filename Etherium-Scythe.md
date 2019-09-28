@@ -6,7 +6,7 @@ _Insert overthinked lore stuff here._
 ## Obtaining:
 It can be created in a Crafting Table, via shaped recipe:
 
-![Etherium Scythe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/6d64dc8574d543419b04b029e74b27479f61b90b/.github/wiki/craft/etherium_scythe_craft.png)
+![Etherium Scythe Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/etherium_scythe_craft.png)
 <br/>
 <br/>
 ## Effects:
