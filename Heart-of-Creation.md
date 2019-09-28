@@ -1,6 +1,6 @@
 _- How powerful you desire to be?.._<br/>_- Yes._
 
-![Heart of Creation](https://i.imgur.com/Ccn3V7j.png)
+![Heart of Creation](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/heart_of_creation.png)
 <br/>
 <br/>
 ## Obtaining:
@@ -8,7 +8,7 @@ There are no known ways of obtaining this item.
 <br/>
 <br/>
 ## Effects:
-When worn in the Spellstone slot, it will give the bearer immunity to fire, lava and most status effects. It will also allow them to freely fly and will render them indestructible.
+When worn in the Spellstone slot, it will give the bearer immunity to wide range of environmental damage types and most status effects. It will allow them to freely fly and will render them indestructible. When flying, **Heart of Creation** will also compensate mining speed penalty, boosting block breaking rate back to regular value.
 <br/>
 <br/>
 ## Trivia:
