@@ -19,4 +19,4 @@ Flight granted by **Gift of the Heaven** is completely similar to the flight in 
 The exact consumption mechanic for the scroll is as following:<br/>
 Each tick the bearer is actually flying, there is a **2,5% chance** that **1 experience point** will be subtracted from player's total experience. This results in average consumption of **0.5 experience points** per seconds, but may vary depending on the rand... I mean, depending on the will of the fate.
 
-Once player has 0 experience left, flight ability will be immediately disabled. This could be quite dangerous if you are flying on great heights or above the Void, so keeping track of your available experience is recommended.
+Once you have 0 experience left, flight ability will be immediately disabled. This could be quite dangerous if you are flying on great heights or above the Void, so keeping track of your available experience is recommended.
