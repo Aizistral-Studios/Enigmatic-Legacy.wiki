@@ -3,10 +3,28 @@
 
 **Conventional Items:**
 * [Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)
+* [Etherium Ore](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ore)
+* [Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium Ingot)
+* [Ender Rod](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ender-Rod)
 * [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
 * [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
+* [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
+* [Lore Fragment](https://github.com/Extegral/Enigmatic-Legacy/wiki/Lore-Fragment)
+
+**Tools and Weapons:**
+* [Axe of Executioner](https://github.com/Extegral/Enigmatic-Legacy/wiki/Axe-of-Executioner)
+* [Etherium Broadsword](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Broadsword)
+* [Etherium Pickaxe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Pickaxe)
+* [Etherium Waraxe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Waraxe)
+* [Etherium Shovel](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Shovel)
+* [Etherium Scythe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Scythe)
+
+**Armor:**
+* [Etherium Armor](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Armor)
+
+**Conventional Items:**
 
 **Potions:**
 * [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
