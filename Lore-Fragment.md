@@ -21,3 +21,5 @@ Their main purpose lies in ability to combine them with basically any item, in o
 **Lore Fragment** shouldn't necessarily have both custom name and lore lines written to it. If only text is written - the item to which it is applied will have those lines attached, but it's name will remain the same. Same for only name.
 
 The lore lines and custom name on the fragment, however, displace previous name and lore lines applied to the item (if present).
+
+Applying lore fragment to any item always costs exactly **4 levels** of experience. In cannot be applied to multiple items at once - if stack of more than one item is placed in left slot in the **Anvil**, it simply won't work.
