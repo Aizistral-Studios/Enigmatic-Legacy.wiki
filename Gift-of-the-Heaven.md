@@ -1,6 +1,6 @@
 _Insert overthinked lore stuff here._
 
-![Gift of the Heaven](https://i.imgur.com/yqJk3Sw.png)
+![Gift of the Heaven](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/heaven_scroll.png)
 <br/>
 <br/>
 ## Obtaining:
@@ -10,7 +10,7 @@ It can be created in a Crafting Table, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When worn in the Arcane Scroll slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience.
+When worn in the Arcane Scroll slot, it will provide the bearer with an ability to freely fly, at the cost of slowly consuming their experience. When flying, it will also compensate mining speed penalty, boosting block breaking rate back to regular value.
 <br/>
 <br/>
 ## Trivia:
