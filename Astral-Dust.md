@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be commonly found in chests generated within End Cities.
+It can be commonly found in chests generated within **End Cities**.
 <br/>
 <br/>
 ## Trivia:
