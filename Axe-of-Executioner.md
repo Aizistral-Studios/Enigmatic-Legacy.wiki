@@ -4,7 +4,7 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be created in a Crafting Table, via shaped recipe:
+It can be created in a **Crafting Table**, via shaped recipe:
 
 ![Axe of Executioner Recipe](https://i.imgur.com/XllUb3T.png)
 
@@ -27,6 +27,6 @@ List of monsters that could be beheaded includes:
 
 Chance to behead **Wither Skeleton** stacks up with default chance of it to drop it's head.
 
-Additional **Looting** level provided by **Emblem of Monster Slayer** also counts up towards the increase in beheading chance, allowing to reach a maximum chance of **30%**.
+Additional **Looting** level provided by **[Emblem of Monster Slayer](https://github.com/Extegral/Enigmatic-Legacy/wiki/Emblem-of-Monster-Slayer)** also counts up towards the increase in beheading chance, allowing to reach a maximum chance of **30%**.
 
 Texture of the axe is directly copied from **Forbidden Magic**, and from there is originated idea behind it's functioning.
