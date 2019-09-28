@@ -16,7 +16,7 @@ Has a **10% chance** to behead monsters slain with this weapon. Each level of **
 <br/>
 <br/>
 ## Trivia:
-**Axe of Executioner** could be considered the strongest weapon in game, given it's high attack speed (50% faster than that of a vanilla swords) and damage.
+**Axe of Executioner** could be considered the strongest weapon in game, given it's high attack damage.
 
 List of monsters that could be beheaded includes:
 * Zombie;
