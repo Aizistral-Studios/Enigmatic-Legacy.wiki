@@ -4,8 +4,8 @@ _Insert overthinked lore stuff here._
 <br/>
 <br/>
 ## Obtaining:
-It can be relatively rarely found in chests generated within End Cities.
+It can be relatively rarely found in chests generated within **End Cities**.
 <br/>
 <br/>
 ## Trivia:
-Etherium Ore can be smelted into Etherium Ingot in the Furnace or Blast Furnace.
+**Etherium Ore** can be smelted into **[Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)** in the **Furnace** or **Blast Furnace**.
