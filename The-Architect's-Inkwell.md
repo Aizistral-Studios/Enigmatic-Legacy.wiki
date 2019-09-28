@@ -1,12 +1,12 @@
 _Insert overthinked lore stuff here._
 
-![The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/lore_inscriber.png)
+![The Architect's Inkwell](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_inscriber.png)
 <br/>
 <br/>
 ## Obtaining:
 It can be created in a Crafting Table, via shaped recipe:
 
-![The Architect's Inkwell Recipe](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/craft/lore_inscriber_craft.png)
+![The Architect's Inkwell Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/craft/lore_inscriber_craft.png)
 
 Alternatively, there is a chance to find it in most Overworld dungeons, or in End Cities.
 <br/>
@@ -22,7 +22,7 @@ All special and formatting symbols, however, are counted towards the maximum num
 
 Here is an example of inscribing a text line with dark purple color formatting applied:
 
-![The Architect's Inkwell Recipe](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/lore_inscriber_writing.png)
+![The Architect's Inkwell Recipe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_inscriber_writing.png)
 
 Operations with The Architect's Inkwell and Lore Fragment in Anvil always cost one level of experience.
 
@@ -30,4 +30,4 @@ Operations with The Architect's Inkwell and Lore Fragment in Anvil always cost o
 
 For the reference, here is all possible Minecraft formattings depicted graphically:
 
-![Minecraft Formatting](https://github.com/Extegral/Enigmatic-Legacy/raw/master/.github/wiki/mc_formatting.gif)
+![Minecraft Formatting](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/mc_formatting.gif)
