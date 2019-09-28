@@ -12,7 +12,7 @@ While equipped in **Spellstone** slot, it will give the bearer **65% Magic Damag
 <br/>
 <br/>
 ## Trivia
-Spellstone's active ability ignores any obstacles when searching for entities. Also, it doesn't check location safety before teleporting the user - so, the position of player could be in blocks, liquids or in the air. But it will always be on the same Y coordinate as a targeted entity and about one block behind it.
+Spellstone's active ability ignores any obstacles when searching for entities. Also, it doesn't check location safety before teleporting the user - so, the position of player could be in blocks, liquids or in the air. But it will always be on the same **Y coordinate** as a targeted entity and about one block behind it.
 
 After teleporting the player behind an entity, it sets them to be looking right at the targeted entity, allowing to instantly attack it. With quick enough reaction, you can even deal a critical hit. The only exception could be exceptionally small or unusual entities, like fishes - then player's crosshair usually ends up a bit above the target.
 
