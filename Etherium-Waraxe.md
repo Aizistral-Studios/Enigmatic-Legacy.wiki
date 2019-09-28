@@ -16,4 +16,4 @@ When mining a block that waraxe is effective on, it will break additional such b
 ## Trivia:
 Etherium Waraxe has 3000 points of durability and slightly faster breaking speed, simiral to other tools made of Etherium. It's noticeable difference from regular axes is that it can effectively harvest not only wood, but also leaves, cactus and bamboo.
 
-It is also considered one of three etherium tools that are effective as weapons. Etherium Waraxe has longest attack cooldown of them all, even longer than that of vanilla axes - but deals 16 points of damage on regular attack, which is, needless to say, a lot. Combined with ability to disable shields, the waraxe can be especially devastating in PvP.
+It is also considered one of three etherium tools that are effective as weapons. Etherium Waraxe has longest attack cooldown of them all, even longer than that of vanilla axes - but deals 16 points of damage on regular attack, which is, needless to say, a lot. Combined with ability to disable shields, the waraxe can be especially deadly in PvP.
