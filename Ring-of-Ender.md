@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Handshake with the cosmic abyss. How romantic._
 
 ![Ring of Ender](https://i.imgur.com/Z8sV8mw.png)
 <br/>
