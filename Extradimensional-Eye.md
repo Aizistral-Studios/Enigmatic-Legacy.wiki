@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Yes, it stares right in your eyes. Always._
 
 ![Extradimensional Eye](https://i.imgur.com/ffthFRW.png)
 <br/>
