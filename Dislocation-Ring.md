@@ -1,4 +1,4 @@
-_Make sure that there's no... uhmm... biowastes dropped anywhere around, before wearing it._
+_Don't get any close to cesspools when wearing it. You won't be happy to see what happens._
 
 ![Dislocation Ring](https://i.imgur.com/zR7qHXw.png)
 <br/>
