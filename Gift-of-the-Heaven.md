@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Looks like they've made sure that the wings won't meltdown in the sunlight this time._
 
 ![Gift of the Heaven](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/heaven_scroll.png)
 <br/>
