@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Big blade for a big boy... Oh, wait, you're a girl?_
 
 ![Etherium Broadsword](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_broadsword.png)
 <br/>
