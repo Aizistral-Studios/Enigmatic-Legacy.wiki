@@ -1,4 +1,4 @@
-_Rumors are, that all of them have some purpose, not discovered yet by mortal minds... and perhaps, it never will be._
+_Rumors are, that each of these have some purpose, not discovered yet by mortal minds... and perhaps, it never will be._
 
 ![Enigmatic Amulet](https://i.imgur.com/MVP15m5.png)
 <br/>
