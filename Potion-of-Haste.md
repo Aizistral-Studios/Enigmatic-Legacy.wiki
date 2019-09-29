@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Patented medication for people who are always too late._
 
 ![Potion of Haste, Default](https://i.imgur.com/ApW21dU.png)
 <br/>
