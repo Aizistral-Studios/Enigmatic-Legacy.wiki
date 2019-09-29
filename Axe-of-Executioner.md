@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Best weapon against the creatures of the horror is horror itself._
 
 ![Axe of Executioner](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/forbidden_axe.png)
 <br/>
