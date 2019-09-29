@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_You will not fear anymore. You will become the fear._
 
 ![Pearl of the Void](https://i.imgur.com/fKwiWpe.png)
 <br/>
