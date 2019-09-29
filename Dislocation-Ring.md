@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Make sure that there's no... uhmm... biowastes dropped anywhere around, before wearing it._
 
 ![Dislocation Ring](https://i.imgur.com/zR7qHXw.png)
 <br/>
