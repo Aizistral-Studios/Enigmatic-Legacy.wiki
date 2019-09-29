@@ -16,7 +16,7 @@ Smelting **Etherium Ingot** takes twice as much time as regular smelting recipes
 
 The ore, which is required to obtain the ingots, can only be found in **End Cities**. Collecting enough of **[Etherium Ore](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ore)** can be quite the challenge, especially if player is amining for full set of tools and armor. Classically, tools require less ingots than armor pieces - but it is slightly compensated by requirement of **[Ender Rods](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ender-Rod)**, which in order require **[Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)** to be crafted.
 
-Tools and armor than can be crafted out of Etherium currently include:
+Tools and armor than can be crafted out of **Etherium** currently include:
 * **[Etherium Broadsword](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Broadsword)**
 * **[Etherium Waraxe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Waraxe)**
 * **[Etherium Scythe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Scythe)**
