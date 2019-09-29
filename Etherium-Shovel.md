@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_That's one compact excavator._
 
 ![Etherium Shovel](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_shovel.png)
 <br/>
