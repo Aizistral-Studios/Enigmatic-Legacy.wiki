@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Classic of all classics._
 
 ![Etherium Pickaxe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_pickaxe.png)
 <br/>
