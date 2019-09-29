@@ -1,4 +1,4 @@
-_That's one compact excavator._
+_That's one compact and portable excavator._
 
 ![Etherium Shovel](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_shovel.png)
 <br/>
