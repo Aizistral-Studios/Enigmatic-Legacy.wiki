@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_A weapon worthy of true viking... or a true lumberjack. Any of these guys should suffice._
 
 ![Etherium Waraxe](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_waraxe.png)
 <br/>
