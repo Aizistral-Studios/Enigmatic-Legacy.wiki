@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_You see, I am a very magnetic personality..._
 
 ![Magnetic Ring](https://i.imgur.com/Gvl5WCW.png)
 <br/>
