@@ -1,4 +1,4 @@
-_You will not fear anymore. You will become the fear._
+_You will not fear anymore. You will become the fear itself._
 
 ![Pearl of the Void](https://i.imgur.com/fKwiWpe.png)
 <br/>
