@@ -1,4 +1,4 @@
-_For centuries, it was the bane of creatures lurking in the dark._
+_Whoever fights monsters should see to it that in the process he does not become a monster._
 
 ![Emblem of Monster Slayer](https://i.imgur.com/Ez00vi3.png)
 <br/>
