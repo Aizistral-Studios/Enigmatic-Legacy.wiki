@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Like a Blaze Rod, but... More enderic, I guess?_
 
 ![Ender Rod](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/ender_rod.png)
 <br/>
