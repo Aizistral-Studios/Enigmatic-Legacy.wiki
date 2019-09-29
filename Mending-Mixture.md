@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Don't try to drink it. You will not like the consequences, trust me._
 
 ![Mending Mixture](https://i.imgur.com/HBep5p8.png)
 <br/>
