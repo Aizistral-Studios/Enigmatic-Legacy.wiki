@@ -1,4 +1,4 @@
-_Insert some overthinked lore stuff here._
+_Paradoxically, it's only hot for those who does not touch it._
 
 ![Blazing Core](https://i.imgur.com/Y3HjHFn.png)
 <br/>
