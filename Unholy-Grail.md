@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_...but it's beyond the pale._
 
 ![Unholy Grail](https://i.imgur.com/RBPnaF4.png)
 <br/>
