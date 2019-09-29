@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Where do I put this scroll?.. I can't remember where I put this scroll!_
 
 ![Scroll of Ageless Wisdom](https://i.imgur.com/ews5sU7.png)
 <br/>
