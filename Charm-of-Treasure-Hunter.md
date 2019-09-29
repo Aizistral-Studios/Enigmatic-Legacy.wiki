@@ -1,6 +1,6 @@
 _If only you knew what greed makes to people..._
 
-![Charm of Treasure Hunter](https://i.imgur.com/MxWyhIr.png)
+![Charm of Treasure Hunter](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/mining_charm.png)
 <br/>
 <br/>
 ## Obtaining:
