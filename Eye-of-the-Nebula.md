@@ -1,4 +1,4 @@
-_Insert some overthinked lore stuff here._
+_Enderman, Enderman! Does whatever the Ender can..._
 
 ![Eye of Nebula](https://i.imgur.com/dEL8xqV.png)
 <br/>
