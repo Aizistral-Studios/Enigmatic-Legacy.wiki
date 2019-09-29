@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Sadly, wherever you go - you will always take yourself with you._
 
 ![Potion of Recall](https://i.imgur.com/i5Zdfy0.png)
 <br/>
