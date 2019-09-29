@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Next generation of bikini armor._
 
 ![Etherium Helmet](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_helmet.png)
 
