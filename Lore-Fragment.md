@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_It is known exactly that there were a lot of ancient writings, created in times long before your advent, containing priceless knowledge pieces and depicting some of the most important historical events. The fact that nothing of this knowledge remained to present moment almost gives the impression, that something intentionally seeked and destroyed all of it.<br/>Something... or someone._
 
 ![Lore Fragment](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_fragment.png)
 <br/>
