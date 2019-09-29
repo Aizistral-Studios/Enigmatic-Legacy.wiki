@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_There is a special advancement for dying with it in Hardcore world that were played for at least a week._
 
 ![Scroll of Postmortal Recall](https://i.imgur.com/vp7xHo6.png)
 <br/>
