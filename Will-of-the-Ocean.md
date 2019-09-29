@@ -1,4 +1,4 @@
-_Insert some overthinked lore stuff here._
+_Don't stay underwater for too long, though. You may eventually forget how to breathe air._
 
 ![Will of the Ocean](https://i.imgur.com/QubkhDj.png)
 <br/>
