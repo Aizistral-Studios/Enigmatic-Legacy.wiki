@@ -1,4 +1,4 @@
-_Best weapon against the creatures of the horror is the horror itself._
+_Evil weapon against evil creatures. I bet this will work perfectly._
 
 ![Axe of Executioner](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/forbidden_axe.png)
 <br/>
