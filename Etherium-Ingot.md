@@ -1,4 +1,4 @@
-_Don't let it's name confuse you. It is physically solid. Very._
+_Don't let this name confuse you. It is physically solid. Very._
 
 ![Etherium Ingot](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_ingot.png)
 <br/>
