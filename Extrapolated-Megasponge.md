@@ -1,4 +1,4 @@
-_Don't leave this thing unattended, it is more powerful than you could imagine - given enough time, it will consume entire oceans._
+_Don't leave this thing unattended. Given enough time, it will drain entire oceans._
 
 ![Extrapolated Megasponge](https://i.imgur.com/0hk6clQ.png)
 <br/>
