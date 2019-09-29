@@ -1,4 +1,4 @@
-_Insert overthinked lore stuff here._
+_Shamelessly stolen from the very depths of cosmic well of time._
 
 ![Astral Dust](https://i.imgur.com/fnigmIm.png)
 <br/>
