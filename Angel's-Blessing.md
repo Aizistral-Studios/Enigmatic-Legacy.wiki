@@ -1,4 +1,4 @@
-_Insert some overthinked lore stuff here._
+_Skeletons will not be any happy to see this. Unless they are trumpet skeletons, of course. These guys would be really happy._
 
 ![Angel's Blessing](https://i.imgur.com/obxDf27.png)
 <br/>
