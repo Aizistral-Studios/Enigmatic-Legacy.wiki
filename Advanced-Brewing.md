@@ -1,6 +1,6 @@
 Since update **1.2.0**, **Enigmatic Legacy** introduces whole new level of brewing.
 
-In addition to extended and empowered vanilla potions, it implements new variation of them - this being ultimate version. Ultimate potion can be brewed from both extended and, if chosen potion has such variation, empowered version. It can be regonized by slightly different overlay and "**Rare**" rarity, while all vanilla potions are "**Common**".
+In addition to extended and empowered vanilla potions, it implements new variation of them - this being ultimate version. It can be regonized by slightly different overlay and "**Rare**" rarity, while all vanilla potions are "**Common**".
 Depending on the status effect of the potion, brewing it into ultimate version may give following results:
 
 * If potion has both extended and empowered version, it's ultimate version will combine duration of extended and effect level of empowered versions. In case with **Strength**, this would mean that it's ultimate potion will apply **Strength II** for **8 minutes**:<br/>
@@ -14,7 +14,7 @@ Depending on the status effect of the potion, brewing it into ultimate version m
 
 ## <ins>How to brew Ultimate Potions:<ins/>
 
-Ultimate potions require **[Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)** to be brewed.
+Ultimate potions can be brewed from both extended and, if chosen potion has such variation, empowered version. They require **[Astral Dust](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Dust)** to be brewed.
 
 ![Ultimate Leaping Brewing](https://i.imgur.com/6KCXncW.png)
 
