@@ -42,3 +42,7 @@ Down here you will find compliances for config versions used by each **Enigmatic
 * **Enigmatic Legacy Version:** 1.2.2 Release, **Config File Version:** Non-Existent
 * **Enigmatic Legacy Version:** 1.3.0 Release, **Config File Version:** 1.0
 * **Enigmatic Legacy Version:** 1.3.1 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.3.2 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.3.3 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.3.4 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.4.0 Release, **Config File Version:** 1.0
