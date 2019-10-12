@@ -1,1 +1,1 @@
-Supported **Enigmatic Legacy** version: **1.3.2**
+Supported **Enigmatic Legacy** version: **1.4.0**
