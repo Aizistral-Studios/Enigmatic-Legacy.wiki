@@ -19,3 +19,5 @@ When worn in the **Ring** slot, it will move any dropped items within **8 blocks
 Dropped items will always move towards bearer of the ring in a straight line. Because of that, they will likely stuck in place if any solid blocks are in their way.
 
 Additionally, any items affected by the ring will have their pickup cooldown set to **0**, allowing to instantly pickup items thrown by other players and effectively preventing the player from throwing anything away unless they hold **Shift**.
+
+If the player has their inventory full and therefore cannot pickup dropped item, Magnetic Ring will not affect it. This prevents items from annoyingly following the player when they can't or don't really want to pick them up.
