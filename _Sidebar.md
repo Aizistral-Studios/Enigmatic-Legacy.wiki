@@ -12,8 +12,10 @@
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
 * [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
 * [Lore Fragment](https://github.com/Extegral/Enigmatic-Legacy/wiki/Lore-Fragment)
+* [Keystone of The Oblivion](https://github.com/Extegral/Enigmatic-Legacy/wiki/Keystone-of-The-Oblivion)
 
 **Tools and Weapons:**
+* [Astral Breaker](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Breaker)
 * [Axe of Executioner](https://github.com/Extegral/Enigmatic-Legacy/wiki/Axe-of-Executioner)
 * [Etherium Broadsword](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Broadsword)
 * [Etherium Pickaxe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Pickaxe)
