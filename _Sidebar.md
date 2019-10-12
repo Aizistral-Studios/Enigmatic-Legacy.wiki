@@ -7,12 +7,12 @@
 * [Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)
 * [Ender Rod](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ender-Rod)
 * [Extradimensional Eye](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extradimensional-Eye)
+* [Keystone of The Oblivion](https://github.com/Extegral/Enigmatic-Legacy/wiki/Keystone-of-The-Oblivion)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
 * [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
 * [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
 * [Lore Fragment](https://github.com/Extegral/Enigmatic-Legacy/wiki/Lore-Fragment)
-* [Keystone of The Oblivion](https://github.com/Extegral/Enigmatic-Legacy/wiki/Keystone-of-The-Oblivion)
 
 **Tools and Weapons:**
 * [Astral Breaker](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Breaker)
