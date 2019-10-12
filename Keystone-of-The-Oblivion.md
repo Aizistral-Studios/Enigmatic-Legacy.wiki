@@ -10,7 +10,7 @@ It can be found in chests generated within **Nether Fortress**. Some also insist
 ## Trivia:
 **Keystone of The Oblivion** serves as ultimate way of dealing with undesired garbage that could get into player's inventory. It has wide adjustability to allow for precise control on what items are consumed, and when. In order to function, it simply requires to reside within player's inventory.
 
-The keystone has list of consumable items that can be viewed by holding **Ctrl** while viewing it's tooltip:
+The keystone has list of consumable items that can be seen by holding **Ctrl** while viewing it's tooltip:
 
 ![Keystone's List](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/oblivion_stone_list.png)
 
