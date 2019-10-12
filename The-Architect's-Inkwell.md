@@ -1,4 +1,4 @@
-_He was truly dedicated to making fabulous things... For the first three thousand years, at least._
+_She was truly dedicated to making fabulous things... For the first three thousand years, at least._
 
 ![The Architect's Inkwell](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/lore_inscriber.png)
 <br/>
