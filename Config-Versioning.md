@@ -20,7 +20,7 @@ It is located in the **Generic Config** category:
 ## Updating Outdated Config
 When you install version of **Enigmatic Legacy** that has newer version of the config, ALL the values in the config file will be resetted to their default values automatically when launching a client/server. Config version will then be changed to newer one.
 
-This also happens upon fallback to versions of **Enigmatic Legacy** with previous config version. It is however will not happen upon downgrading to the versions of **Enigmatic Legacy** that didn't have config versioning implemented yet or when updating from such versions.
+This also happens upon fallback to versions of **Enigmatic Legacy** with previous config version. It is however will not happen upon downgrading to the versions of **Enigmatic Legacy** that didn't have config versioning implemented yet, but will <ins>always</ins> happen upon updating from such versions.
 
 ## Config Management
 Depending on the amount and importance of changes you are making to the config file, you may want to take some actions upon updating to newer config version.
@@ -46,3 +46,10 @@ Down here you will find compliances for config versions used by each **Enigmatic
 * **Enigmatic Legacy Version:** 1.3.3 Release, **Config File Version:** 1.0
 * **Enigmatic Legacy Version:** 1.3.4 Release, **Config File Version:** 1.0
 * **Enigmatic Legacy Version:** 1.4.0 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.4.1 Release, **Config File Version:** ???
+* **Enigmatic Legacy Version:** 1.4.2 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.5.0 Release, **Config File Version:** ???
+* **Enigmatic Legacy Version:** 1.5.1 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.5.2 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.5.3 Release, **Config File Version:** 1.0
+* **Enigmatic Legacy Version:** 1.6.0 Release, **Config File Version:** 1.1
