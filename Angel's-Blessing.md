@@ -1,6 +1,6 @@
 _Skeletons will not be any happy to see this. Unless they are trumpet skeletons, of course. These guys would be really happy._
 
-![Angel's Blessing](https://i.imgur.com/obxDf27.png)
+![Angel's Blessing](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/angel_blessing.png)
 <br/>
 <br/>
 ## Obtaining
