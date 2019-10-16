@@ -22,4 +22,4 @@ The exact conditions for having **Night Vision** when wearing the charm are as f
 * Wearer shouldn't be submerged in water.
 * Wearer shouldn't be able to see the sky.
 * Wearer shouldn't reside in **The End** or the **Nether**.
-* Light level on the wearer's position should be below **3**.
+* Light level on the wearer's position should be below or equal to **8**.
