@@ -13,6 +13,7 @@
 * [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
 * [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
+* [Tome of Hungering Knowledge](https://github.com/Extegral/Enigmatic-Legacy/wiki/Tome-of-Hungering-Knowledge)
 
 **Tools and Weapons:**
 * [Astral Breaker](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Breaker)
