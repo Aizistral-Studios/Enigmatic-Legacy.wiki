@@ -1,12 +1,12 @@
 _If only you knew what greed makes to people..._
 
-![Charm of Treasure Hunter](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/mining_charm.png)
+![Charm of the Treasure Hunter](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/mining_charm.png)
 <br/>
 <br/>
 ## Obtaining:
 It can be created in a **Crafting Table**, via shaped recipe:
 
-![Charm of Treasure Hunter Craft](https://i.imgur.com/jFIdjZO.png)
+![Charm of the Treasure Hunter Craft](https://i.imgur.com/jFIdjZO.png)
 <br/>
 <br/>
 ## Effects:
