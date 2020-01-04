@@ -12,7 +12,7 @@ While worn in **Spellstone** slot, it will give the bearer immunity to hunger, s
 <br/>
 <br/>
 ## Trivia
-Immunity to hunger means, that player will always have full hunger bar. If any attempts to decrease it artificially are made (like from **Hunger** effect), it will be instantly refilled back to **20 points** next tick. However, player's saturation will always be at zero, disallowing them to quickly regenerate their health from consuming food, event if it can be eaten at full hunger.
+Immunity to hunger means, that player will always have full hunger bar. If any attempts to decrease it artificially are made (like from **Hunger** effect), it will be instantly refilled back to **20 points** next tick. However, player's saturation will always be at zero, disallowing them to quickly regenerate their health from consuming food, even if it can be eaten at full hunger.
 
 Since any damage from debuffs is converted into healing, there's a point in brewing and drinking **Poison** potions instead or alongside **Regeneration**, since it will heal the player quicker and last longer.
 
