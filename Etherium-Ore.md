@@ -1,4 +1,4 @@
-_It's truly curious how it came to existence, given that it never appears naturally across any the reaches of The End._
+_It's truly curious how it came to existence, given that it never appears naturally across any of the reaches of The End._
 
 ![Etherium Ore](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_ore.png)
 <br/>
