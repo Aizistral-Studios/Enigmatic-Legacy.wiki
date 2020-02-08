@@ -10,7 +10,7 @@ It can be created in a **Crafting Table**, via shaped recipe:
 <br/>
 <br/>
 ## Effects:
-When mining a block that pickaxe is effective on, it will break additional such blocks in **3x3x1** area centered around the broken block, orientated respectively to the player's sight. This effect will not trigger if they are holding **Shift**, however, allowing to mine individual blocks if it's required.
+When mining a block that breaker is effective on, it will break additional such blocks in **3x3x1** area centered around the broken block, orientated respectively to the player's sight. This effect will not trigger if they are holding **Shift**, however, allowing to mine individual blocks if it's required.
 <br/>
 <br/>
 ## Trivia:
