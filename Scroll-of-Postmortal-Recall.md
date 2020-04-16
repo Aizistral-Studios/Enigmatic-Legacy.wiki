@@ -1,4 +1,4 @@
-_There is a special advancement for dying while having it equipped, in hardcore world that were played for at least a week. I am sure._
+_There is a special advancement for dying while having it equipped, in hardcore world that was played for at least a week. I am sure._
 
 ![Scroll of Postmortal Recall](https://i.imgur.com/vp7xHo6.png)
 <br/>
