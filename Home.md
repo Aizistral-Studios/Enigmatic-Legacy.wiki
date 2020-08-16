@@ -10,4 +10,6 @@ You can use sidebar on the right to navigate to desired pages.
 * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
 * [Config Versioning](https://github.com/Extegral/Enigmatic-Legacy/wiki/Config-Versioning)
 <br/>
-Wiki will be expanded in future, alongside with adding new content and improving existing stuff.<br/>Stay tuned!
+### Important Note:<br/>
+As of 2.0.0 releases, support for this wiki is dropped, as it is rendered reduntant by existence of in-game guidebook.
+It will later be reorganized to only contain important information about certain things about the mod that cannot be learned in-gmae, alike Config Versioning.
