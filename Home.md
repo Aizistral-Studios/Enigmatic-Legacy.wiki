@@ -12,4 +12,4 @@ You can use sidebar on the right to navigate to desired pages.
 <br/><br/>
 
 ## Important Note:
-As of **2.0.0** releases, support for this wiki is dropped, as it is rendered redundant by existence of in-game guidebook.<br/>It will later be reorganized to only contain important information about certain things about the mod that cannot be learned in-gmae, alike Config Versioning.
+As of **2.0.0** releases, support for this wiki is dropped, as it is rendered redundant by existence of in-game guidebook.<br/>It will later be reorganized to only contain information about certain things related to the mod that cannot be learned in-game, alike Config Versioning.
