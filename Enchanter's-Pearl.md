@@ -1,6 +1,6 @@
 _
 
-![Enchanter's Pearl](https://i.imgur.com/1Ml5u6u.png)
+![Enchanter's Pearl](https://i.imgur.com/1Ml5u6u.png?1)
 <br/>
 <br/>
 ## Obtaining:
