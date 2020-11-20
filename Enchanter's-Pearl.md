@@ -19,4 +19,6 @@ When equipped, enchanting does not require **Lapiz Lazuli**.
 ## Trivia:
 This is a cursed item, meaning that can only be used when the **Ring of Seven Curses** is equipped.
 
+This item cannot burn in fire or lava.
+
 Due to the ability to get curse enchants with this item, it works well in conjunction with the **[Scroll of a Thousand Curses](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-a-Thousand-Curses)**
