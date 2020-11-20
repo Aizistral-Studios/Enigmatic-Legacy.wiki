@@ -37,6 +37,7 @@
 * [Charm of Treasure Hunter](https://github.com/Extegral/Enigmatic-Legacy/wiki/Charm-of-Treasure-Hunter)
 * [Emblem of Monster Slayer](https://github.com/Extegral/Enigmatic-Legacy/wiki/Emblem-of-Monster-Slayer)
 * [Extrapolated Megasponge](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extrapolated-Megasponge)
+* [Enchanter's Pearl](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enchanter's-Pearl)
 
 **Rings:**
 * [Iron Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Iron-Ring)
