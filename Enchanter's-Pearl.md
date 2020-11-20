@@ -6,7 +6,7 @@ _
 ## Obtaining:
 It can be created in a **Crafting Table**, via shaped recipe:
 
-![Enchanter's Pearl](https://i.imgur.com/S1XB5DQ.png?1)
+![Enchanter's Pearl](https://i.imgur.com/S1XB5DQ.png?2)
 <br/>
 <br/>
 ## Effects:
