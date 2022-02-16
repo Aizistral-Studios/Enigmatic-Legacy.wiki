@@ -12,4 +12,6 @@ You can use sidebar on the right to navigate to desired pages.
 <br/><br/>
 
 ## Important Note:
-As of **2.0.0** releases, support for this wiki is dropped, as it is rendered redundant by existence of in-game guidebook.<br/>It will later be reorganized to only contain information about certain things related to the mod that cannot be learned in-game, alike Config Versioning.
+As of **2.0.0** releases, support for the wiki is dropped, as it is rendered redundant by existence of in-game guidebook. If you are a modpack developer or whatever, and need to investigate how items work for the modpack - go into creative mode, use command to grant yourself all existing advancements, and you will have all the entries unlocked. If the information in some of them is not enough still - our [Discord server](https://discord.gg/fuWK8ns) is right across, hop in and ask whatever questions you will have.
+
+This wiki will later be reorganized to only contain information about certain things related to the mod that cannot be learned in-game, alike Config Versioning. That is unless someone is willing to sacrifice their time and maintain in, which I am not.
