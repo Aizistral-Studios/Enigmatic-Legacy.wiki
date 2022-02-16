@@ -1,6 +1,6 @@
 Since update **1.3.0**, **Enigmatic Legacy** uses config versioning to simplify updating any values defined by config file.
 
-As a lot of items and features in the mod are affected by config, this is absolutely required to ensure that players receive all balance tweaks and other related changes upon updating to new version of the mod, without having to manually manipulate with the config file.
+As a lot of items and features in the mod are affected by config, this is absolutely required to ensure that players receive all balance tweaks and other related changes upon updating to new version of the mod, without having to manually manipulate the config file.
 
 If you are about to make massive tweaks via the config file, however, it is recommended to read this article in order to avoid loosing your precisely adjusted changes.
 
