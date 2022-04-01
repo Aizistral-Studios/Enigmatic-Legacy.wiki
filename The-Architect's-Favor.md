@@ -5,10 +5,10 @@ _Only a few Believers, chosen by the architect can bear this artifact_
 
 Can be crafted by the chosen using this recipe
 
-<img width="251" alt="crafting favor new" src="https://user-images.githubusercontent.com/102021574/161266595-23ceb5e0-d561-41c1-8095-2c7afe3fdebb.png">
+![The Architect's favor](https://github.com/Aizistral-Studios/Enigmatic-Legacy/blob/1.18.X/.github/wiki/crafting%20Favor.png)
 
 ## Effects
-+1 Luck, +1 Scroll Slot. The Set effect of Etherium gets set of at 80% health. Most active ability cool downs of Spellstones are reduced. Etherium tools mine in a bigger area. Can activate all 10 Minutes to save you, giving you back 50% health and giving some positive effects. Deals +100% damage and 100% Knockback to non Chosen Player.
+When worn in scroll slot, grants the wearer **+1 Luck** and and extra scroll slot, the Set effect of Etherium gets set of at 80% health, most active ability cool downs of Spellstones are reduced. Furthermore Etherium tools mine in a bigger area. It can activate itself all 10 Minutes to save you, giving you back 50% health and giving some positive effects. Allows the wearer to deal **+100% damage** and **100% knockback** to non Chosen Player.
 
 ## Trivia
-To become chosen you must be active on the discord server. It can be disabled if it seems to powerful in the config.
+The Saving ability works like a totem but doesn't consume the scroll
