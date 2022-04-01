@@ -21,4 +21,4 @@ In addition, Etherium tools mine in a 5×5 area rather than the usual 3×3.
 And finally, weilders of the scroll will inflict an additional 100% attack damage and knockback to those who have not been chosen by the Architect, as well as set them ablaze, as if forced to see the light of a truth their mind cannot bare.
 
 ## Trivia
-This arcane scroll is only available to those tho have made a pilgrimage to the Architect's Domain.
+This arcane scroll is only available to those who have made a pilgrimage to the Architect's Domain.
