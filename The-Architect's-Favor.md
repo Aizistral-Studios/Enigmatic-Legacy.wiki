@@ -18,7 +18,7 @@ The power of this scroll has the most noticeable effect on Etherium.
 While wearing a full suit of Etherium armor, this scroll causes the Etherium shield to activate at only 80% full health rather than the usual 50%.
 In addition, Etherium tools mine in a 5×5 area rather than the usual 3×3.
 
-And finally, weilders of the scroll will inflict an additional 100% attack damage and knockback to those who have not been chosen by the Architect, as well as set them ablaze, as if forced to see the light of a truth their mind cannot bare.
+And finally, wielders of the scroll will inflict an additional 100% attack damage and knockback to those who have not been chosen by the Architect, as well as set them ablaze, as if forced to see the light of a truth their mind cannot bear.
 
 ## Trivia
 This arcane scroll is only available to those who have made a pilgrimage to the Architect's Domain.
