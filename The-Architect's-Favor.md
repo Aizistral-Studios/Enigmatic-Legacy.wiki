@@ -1,4 +1,4 @@
-The Architect's Favor is an Arcane Scroll that grants five powerful abilities to the wearer
+The Architect's Favor is an Arcane Scroll that grants several powerful abilities to the wearer
 
 ## Obtaining
 
