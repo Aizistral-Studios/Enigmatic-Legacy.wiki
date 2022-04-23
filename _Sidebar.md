@@ -43,7 +43,6 @@
 * [Charm of Treasure Hunter](https://github.com/Extegral/Enigmatic-Legacy/wiki/Charm-of-Treasure-Hunter)
 * [Emblem of Monster Slayer](https://github.com/Extegral/Enigmatic-Legacy/wiki/Emblem-of-Monster-Slayer)
 * [Extrapolated Megasponge](https://github.com/Extegral/Enigmatic-Legacy/wiki/Extrapolated-Megasponge)
-* [Enchanter's Pearl](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enchanter's-Pearl)
 
 **Rings:**
 * [Iron Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Iron-Ring)
@@ -77,7 +76,7 @@
 * The Twist
 * Scroll of a Thousand Curses
 * Scroll of Infinite Avarice
-* Enchanter's Pearl
+* [Enchanter's Pearl](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enchanter's-Pearl)
 * Twisted Mirror
 * Heart of the Abyss
 * Heart of the Guardian
