@@ -10,7 +10,6 @@
 * [Keystone of The Oblivion](https://github.com/Extegral/Enigmatic-Legacy/wiki/Keystone-of-The-Oblivion)
 * [Lore Fragment](https://github.com/Extegral/Enigmatic-Legacy/wiki/Lore-Fragment)
 * [Mending Mixture](https://github.com/Extegral/Enigmatic-Legacy/wiki/Mending-Mixture)
-* [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 * [The One Box](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-One-Box)
 * [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
 * [Tome of Hungering Knowledge](https://github.com/Extegral/Enigmatic-Legacy/wiki/Tome-of-Hungering-Knowledge)
@@ -26,6 +25,13 @@
 
 **Armor:**
 * [Etherium Armor](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Armor)
+
+**Consumables**
+* Eternal cake
+* Teleportato
+* Exterminato
+* Forbiden Fruit
+* [Unholy Grail](https://github.com/Extegral/Enigmatic-Legacy/wiki/Unholy-Grail)
 
 **Potions:**
 * [Advanced Brewing](https://github.com/Extegral/Enigmatic-Legacy/wiki/Advanced-Brewing)
@@ -44,6 +50,7 @@
 * [Magnetic Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Magnetic-Ring)
 * [Dislocation Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Dislocation-Ring)
 * [Ring of Ender](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-Ender)
+* Ring of Seven curses
 
 **Arcane Scrolls:**
 * [Blank Scroll](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blank-Scroll)
@@ -61,3 +68,20 @@
  * [Eye of the Nebula](https://github.com/Extegral/Enigmatic-Legacy/wiki/Eye-of-the-Nebula)
  * [Pearl of the Void](https://github.com/Extegral/Enigmatic-Legacy/wiki/Pearl-of-the-Void)
  * [Heart of Creation](https://github.com/Extegral/Enigmatic-Legacy/wiki/Heart-of-Creation)
+* Non Euclidean Cube
+
+**Items exclusive to barers of the Seven Curses**
+* Waypoint of the damned
+* Nefarious Essence
+* Twisted Heart
+* The Twist
+* Scroll of a Thousand Curses
+* Scroll of Infinite Avarice
+* Enchanter's Pearl
+* Twisted Mirror
+* Heart of the Abyss
+* Heart of the Guardian
+* Sword of the Ender Slayer
+* Shield of Blazing Pride
+* The Infinitum
+* Cursed Stone
