@@ -49,7 +49,7 @@
 * [Magnetic Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Magnetic-Ring)
 * [Dislocation Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Dislocation-Ring)
 * [Ring of Ender](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-Ender)
-* [Ring of Seven curses] (https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-the-Seven-Curses)
+* [Ring of Seven Curses](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-the-Seven-Curses)
 
 **Arcane Scrolls:**
 * [Blank Scroll](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blank-Scroll)
