@@ -50,7 +50,7 @@
 * [Dislocation Ring](https://github.com/Extegral/Enigmatic-Legacy/wiki/Dislocation-Ring)
 * [Ring of Ender](https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-Ender)
 * [Ring of Seven curses]
-(https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Ring-of-the-Seven-Curses)
+(https://github.com/Extegral/Enigmatic-Legacy/wiki/Ring-of-the-Seven-Curses)
 
 **Arcane Scrolls:**
 * [Blank Scroll](https://github.com/Extegral/Enigmatic-Legacy/wiki/Blank-Scroll)
