@@ -1,6 +1,6 @@
 
 ***
-"Once forged by antediluvian god, it beckons mortals and higher beings alike with promise of untold riches and immeasurable might... 
+"Once forged by an antediluvian god, it beckons mortals and higher beings alike with promise of untold riches and immeasurable might... 
 Be it arrogance or ignorance that leads them to believe they can harness ring's power, both are paid for in suffering the extent of  which defies description."
 - In game tooltip
 ***
