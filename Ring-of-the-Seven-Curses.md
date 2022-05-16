@@ -8,7 +8,7 @@ The Ring of Seven curses is a wearable item that can be equipped in the Curios r
 
 
 
-Seven curses will befall whoever bears it.
+Seven curses will befall whoever bears it:
 
 You will always receive double damage from all sources.
 
@@ -24,7 +24,7 @@ Every death tears your soul apart, leaving behind a soul crystal. Your maximum h
 
 And, you will suffer from incurable insomnia, doomed to attract great swarms of phantoms and lie awake through every night.
 
-However, there is a motivation to undergo such a difficult life... a motivation beyond challenge and brsgging rights. Seven blessings will reward those uho withstand the curses:
+However, there is a motivation to undergo such a difficult life... a motivation beyond challenge and bragging rights, as seven blessings will reward those who withstand the curses:
 
 You will be blessed with a permanent extra looting Level of one.
 
