@@ -4,7 +4,7 @@
 Be it arrogance or ignorance that leads them to believe they can harness ring's power, both are paid for in suffering the extent of  which defies description."
 ***
 
-The Ring of Seven curses is a wearable item that can be equipped in the Curios ring slot. Once it is put on, it cannot be removed. Wearing it significantly and permanently changes gameplay to be extremely challenging.
+The Ring of Seven curses is a wearable item that can be equipped in the Curios ring slot. Every player starts with it in their inventory by default. Once it is put on, it cannot be removed. Wearing it significantly and permanently changes gameplay to be extremely challenging.
 
 
 
