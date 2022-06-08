@@ -56,7 +56,6 @@
 * [Gift of the Heaven](https://github.com/Extegral/Enigmatic-Legacy/wiki/Gift-of-the-Heaven)
 * [Scroll of Ageless Wisdom](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Ageless-Wisdom)
 * [Scroll of Postmortal Recall](https://github.com/Extegral/Enigmatic-Legacy/wiki/Scroll-of-Postmortal-Recall)
-* [The Architect's Favor](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Architect's-Favor)
 
 **Spellstones:**
  * [The Spellstones](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Spellstones)
