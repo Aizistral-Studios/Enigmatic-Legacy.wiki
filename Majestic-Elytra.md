@@ -1,6 +1,6 @@
-https://imgur.com/jzPW0MC
-https://imgur.com/btklphF
+![](https://imgur.com/jzPW0MC)
 
+![](https://imgur.com/btklphF)
 ***
 
 _It is coloured with such vibrant patterns, it will leave nobody in doubt reguarding its magnificent, extraordinary qualities_
