@@ -1,3 +1,7 @@
+![](file:///C:/Mazz's%20Stuff/Minecraft/Original%20Assets/Enigmatic%20Legacy/textures/items/enigmatic_elytra.png)
+
+***
+
 _It is coloured with such vibrant patterns, it will leave nobody in doubt reguarding its magnificent, extraordinary qualities_
 
 -The Architect
