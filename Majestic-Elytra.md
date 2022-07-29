@@ -1,6 +1,5 @@
 ![](https://imgur.com/jzPW0MC)
-
-![](https://imgur.com/btklphF)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/PlCmrCb"  ><a href="//imgur.com/a/PlCmrCb">Majestic Elytra Model</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 ***
 
 _It is coloured with such vibrant patterns, it will leave nobody in doubt reguarding its magnificent, extraordinary qualities_
