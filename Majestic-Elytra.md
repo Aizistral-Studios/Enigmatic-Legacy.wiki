@@ -1,4 +1,5 @@
-![](file:///C:/Mazz's%20Stuff/Minecraft/Original%20Assets/Enigmatic%20Legacy/textures/items/enigmatic_elytra.png)
+https://imgur.com/jzPW0MC
+https://imgur.com/btklphF
 
 ***
 
