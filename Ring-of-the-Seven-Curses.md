@@ -56,3 +56,21 @@ Shulkers will drop astral dust.
 And the Ender Dragon will leave a Heart of the Abyss floating where she died.
 
 You ean create and use unique relies, found in the article section Items Exclusive to bearers of the Ring of Seven Curses.
+These items are as follows:
+Waypoint of the damned
+[Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
+Twisted Heart
+The Twist
+Scroll of a Thousand Curses
+Scroll of Infinite Avarice
+[Enchanter's Pearl](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enchanter's-Pearl)
+Twisted Mirror
+Heart of the Abyss
+Heart of the Guardian
+Sword of the Ender Slayer
+Shield of Blazing Pride
+Tome of Devoured Malignancy
+Testament of Contempt
+The Infinitum
+Burden of Desolation
+Cursed Stone
