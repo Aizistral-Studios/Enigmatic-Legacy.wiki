@@ -27,7 +27,7 @@
 * [Etherium Armor](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Armor)
 
 **Consumables**
-* Eternal cake
+* [Eternal cake](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Eternal-Cake)
 * Teleportato
 * Exterminato
 * Forbiden Fruit
