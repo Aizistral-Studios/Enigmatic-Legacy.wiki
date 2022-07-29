@@ -69,7 +69,7 @@
 * Non Euclidean Cube
 
 **Items exclusive to barers of the Seven Curses**
-* Waypoint of the damned
+* [Waypoint of the damned](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Wayfinder-of-the-Damned)
 * [Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
 * Twisted Heart
 * The Twist
