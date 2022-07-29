@@ -71,7 +71,7 @@
 **Items exclusive to barers of the Seven Curses**
 * [Waypoint of the damned](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Wayfinder-of-the-Damned)
 * [Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
-* Twisted Heart
+* [Twisted Heart](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Twisted-Heart)
 * The Twist
 * Scroll of a Thousand Curses
 * Scroll of Infinite Avarice
