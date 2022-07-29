@@ -14,7 +14,7 @@
 * [The Architect's Inkwell](https://github.com/Extegral/Enigmatic-Legacy/wiki/The-Architect's-Inkwell)
 * [Tome of Hungering Knowledge](https://github.com/Extegral/Enigmatic-Legacy/wiki/Tome-of-Hungering-Knowledge)
 
-**Tools and Weapons:**
+**Equipment:**
 * [Astral Breaker](https://github.com/Extegral/Enigmatic-Legacy/wiki/Astral-Breaker)
 * [Axe of Executioner](https://github.com/Extegral/Enigmatic-Legacy/wiki/Axe-of-Executioner)
 * [Etherium Broadsword](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Broadsword)
@@ -22,9 +22,8 @@
 * [Etherium Waraxe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Waraxe)
 * [Etherium Shovel](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Shovel)
 * [Etherium Scythe](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Scythe)
-
-**Armor:**
 * [Etherium Armor](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Armor)
+* [The Majestic Elytra](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Majestic-Elytra)
 
 **Consumables**
 * [Eternal cake](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Eternal-Cake)
