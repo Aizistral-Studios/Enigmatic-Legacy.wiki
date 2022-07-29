@@ -1,5 +1,3 @@
-![](https://imgur.com/jzPW0MC)
-![MEM](https://imgur.com/a/PlCmrCb)
 ***
 
 _It is coloured with such vibrant patterns, it will leave nobody in doubt reguarding its magnificent, extraordinary qualities_
