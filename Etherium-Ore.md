@@ -7,5 +7,5 @@ _It's truly curious how it came to existence, given that it never appears natura
 It can be relatively rarely found in chests generated within **End Cities**.
 <br/>
 <br/>
-## Trivia:
+## Uses:
 **Etherium Ore** can be smelted into **[Etherium Ingot](https://github.com/Extegral/Enigmatic-Legacy/wiki/Etherium-Ingot)** in the **Furnace** or **Blast Furnace**.
