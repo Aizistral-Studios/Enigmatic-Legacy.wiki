@@ -1,4 +1,4 @@
-_Whether it seeks your shattered soul to aid you, or if it has clandestine motivations you know not._
+_Whether it seeks your shattered soul to aid you, or if it has clandestine motivations, you know not._
 
 ![Compass](https://user-images.githubusercontent.com/89182296/182046961-87ce5fc6-182f-43fb-8275-9e124ebd83fe.png)
 
@@ -9,4 +9,4 @@ A tool exclusive to those who bare the seven curses, this enchanted compass will
 
 
 ## Trivia:
-Be wary, as this tool will malfunction in soul sand vallies, spinning about without purpose.
+Be wary, as this tool will malfunction in soul sand valleys, spinning about without purpose.
