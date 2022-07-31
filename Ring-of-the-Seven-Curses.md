@@ -59,7 +59,7 @@ You ean create and use unique relies, found in the article section Items Exclusi
 These items are as follows:
 • [Wayfinder of the damned](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Wayfinder-of-the-Damned)
 • [Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
-• Twisted Heart
+• [Twisted Heart](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Twisted-Heart)
 • [The Twist](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Twist)
 • Scroll of a Thousand Curses
 • Scroll of Infinite Avarice
