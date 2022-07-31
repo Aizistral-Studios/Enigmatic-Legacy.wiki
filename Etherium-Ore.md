@@ -1,6 +1,6 @@
 _It's truly curious how it came to existence, given that it never appears naturally across any of the reaches of The End._
 
-![Etherium Ore](https://raw.githubusercontent.com/Extegral/Enigmatic-Legacy/master/.github/wiki/etherium_ore.png)
+![Drawing 22](https://user-images.githubusercontent.com/89182296/182038298-597775d3-8461-4bf0-aaa7-fedd72836fcd.png)
 <br/>
 <br/>
 ## Obtaining:
