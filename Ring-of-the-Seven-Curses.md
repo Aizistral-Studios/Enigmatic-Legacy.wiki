@@ -60,7 +60,7 @@ These items are as follows:
 • Waypoint of the damned
 • [Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
 • Twisted Heart
-• The Twist
+• [The Twist](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Twist)
 • Scroll of a Thousand Curses
 • Scroll of Infinite Avarice
 • [Enchanter's Pearl](https://github.com/Extegral/Enigmatic-Legacy/wiki/Enchanter's-Pearl)
