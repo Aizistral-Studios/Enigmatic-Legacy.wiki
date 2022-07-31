@@ -57,7 +57,7 @@ And the Ender Dragon will leave a Heart of the Abyss floating where she died.
 
 You ean create and use unique relies, found in the article section Items Exclusive to bearers of the Ring of Seven Curses.
 These items are as follows:
-• Waypoint of the damned
+• [Wayfinder of the damned](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Wayfinder-of-the-Damned)
 • [Nefarious Essence](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/Nefarious-Essence)
 • Twisted Heart
 • [The Twist](https://github.com/Aizistral-Studios/Enigmatic-Legacy/wiki/The-Twist)
